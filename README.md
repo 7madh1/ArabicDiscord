@@ -4,7 +4,7 @@
 
 ### تجربة تعريب Discord العربية الكاملة لـ **Vencord** و **BetterDiscord**
 
-**تطوير: [`7madh`](https://github.com/7madh1) · الإصدار `v0.1.0` · متوافق مع `Discord app-1.0.9270`**
+**تطوير: [`7madh`](https://github.com/7madh1) · الإصدار `v0.1.0` · متوافق مع `Discord app-1.0.9274`**
 
 [![Validate & Build](https://github.com/7madh1/ArabicDiscord/actions/workflows/validate.yml/badge.svg)](https://github.com/7madh1/ArabicDiscord/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/badge/Release-v0.1.0-5865F2?style=flat-square&logo=github)](https://github.com/7madh1/ArabicDiscord/releases)
@@ -18,7 +18,7 @@
 
 ## المميزات
 
-- **تعريب شامل لآخر إصدار (`Discord app-1.0.9270`)**: أكثر من `20,370` نص بسيط و`6,915` رسالة تفاعلية مع صيغ الجمع العربية الكاملة (المفرد والمثنى والجمع والتمييز).
+- **تعريب شامل لآخر إصدار (`Discord app-1.0.9274`)**: أكثر من `24,100` نص بسيط و`6,915` رسالة تفاعلية مع صيغ الجمع العربية الكاملة (المفرد والمثنى والجمع والتمييز).
 - **تحديث تلقائي وخفيف للترجمات (`DataStore` / `IndexedDB`)**: القواميس لا تُضخّم حزمة الإضافة؛ تُحمَّل عن بُعد وتُحفظ محليًا مع فحص دوري كل 6 ساعات وزر تحديث يدوي فوري.
 - **دعم Vencord وBetterDiscord من نواة واحدة**: نسخة أصلية لـ Vencord ونسخة مبنية جاهزة لـ BetterDiscord مع واجهة إعدادات عربية كاملة.
 - **13 خطًا عربيًا + تحجيم مرن (`90% - 120%`)**: خطوط مثل `Cairo`، `Tajawal`، `Almarai`، `Alexandria`، `IBM Plex Sans Arabic`، `Noto Sans Arabic` بالإضافة لخط النظام.

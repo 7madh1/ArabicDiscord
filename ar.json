@@ -24150,6 +24150,11 @@
         "Draw": "رسم",
         "Ping": "إشارة",
         "Your friends can now draw and stamp over your stream. Toggle this at any time in your stream settings.": "يمكن لأصدقائك الآن الرسم ووضع الطوابع على بثك. يمكنك تبديل هذا الخيار في أي وقت من إعدادات البث.",
-        "You can now draw and stamp over your friend's stream. The streamer and all viewers will see it on their screen too!": "يمكنك الآن الرسم ووضع الطوابع على بث صديقك. وسيراها صاحب البث وجميع المشاهدين على شاشاتهم أيضاً!"
+        "You can now draw and stamp over your friend's stream. The streamer and all viewers will see it on their screen too!": "يمكنك الآن الرسم ووضع الطوابع على بث صديقك. وسيراها صاحب البث وجميع المشاهدين على شاشاتهم أيضاً!",
+        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can.": "Phoenix هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن.",
+        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can": "Phoenix هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن",
+        "Try Phoenix early with Nitro": "جرّب Phoenix مبكرًا مع Nitro",
+        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime.": "سيصبح Phoenix متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي Nitro تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت.",
+        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime": "سيصبح Phoenix متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي Nitro تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت"
     }
 }

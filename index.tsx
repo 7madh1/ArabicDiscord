@@ -982,44 +982,46 @@ function lookupString(raw: string, lookups: LookupMaps): string | undefined {
             if (normHit) return cacheLookupResult(raw, normHit);
         }
 
-        for (const [pattern, replacement] of DYNAMIC_NUMBER_PATTERNS) {
-            const match = pattern.exec(norm);
-            if (match) {
-                return cacheLookupResult(raw, formatRegexReplacement(match, replacement));
+        if (norm.length <= 220) {
+            for (const [pattern, replacement] of DYNAMIC_NUMBER_PATTERNS) {
+                const match = pattern.exec(norm);
+                if (match) {
+                    return cacheLookupResult(raw, formatRegexReplacement(match, replacement));
+                }
             }
-        }
 
-        const compoundHit = formatDynamicCompound(norm);
-        if (compoundHit) return cacheLookupResult(raw, compoundHit);
+            const compoundHit = formatDynamicCompound(norm);
+            if (compoundHit) return cacheLookupResult(raw, compoundHit);
 
-        for (const entry of DYNAMIC_PLURAL_PATTERNS) {
-            const match = entry.re.exec(norm);
-            if (!match) continue;
-            const rawNum = match[1];
-            const hasPlus = Boolean(entry.supportsPlus && match[2] === "+");
-            const parsed = Number(rawNum.replace(/,/g, ""));
-            if (!Number.isFinite(parsed)) continue;
-            if (hasPlus) {
-                const mod100 = parsed % 100;
-                const unit = mod100 >= 3 && mod100 <= 10 ? entry.few : entry.many;
-                return cacheLookupResult(raw, `${entry.prefix ?? ""}\u2066${rawNum}+\u2069 ${unit}`);
+            for (const entry of DYNAMIC_PLURAL_PATTERNS) {
+                const match = entry.re.exec(norm);
+                if (!match) continue;
+                const rawNum = match[1];
+                const hasPlus = Boolean(entry.supportsPlus && match[2] === "+");
+                const parsed = Number(rawNum.replace(/,/g, ""));
+                if (!Number.isFinite(parsed)) continue;
+                if (hasPlus) {
+                    const mod100 = parsed % 100;
+                    const unit = mod100 >= 3 && mod100 <= 10 ? entry.few : entry.many;
+                    return cacheLookupResult(raw, `${entry.prefix ?? ""}\u2066${rawNum}+\u2069 ${unit}`);
+                }
+                const formatted = formatArabicUnit(
+                    parsed,
+                    entry.single,
+                    entry.dual,
+                    entry.few,
+                    entry.many,
+                    rawNum,
+                );
+                return cacheLookupResult(raw, `${entry.prefix ?? ""}${formatted}`);
             }
-            const formatted = formatArabicUnit(
-                parsed,
-                entry.single,
-                entry.dual,
-                entry.few,
-                entry.many,
-                rawNum,
-            );
-            return cacheLookupResult(raw, `${entry.prefix ?? ""}${formatted}`);
         }
     } else if (norm.length >= 4) {
         const normHit = getNormLookupMap(lookups).get(norm.toLowerCase());
         if (normHit) return cacheLookupResult(raw, normHit);
     }
 
-    if (norm.includes(" ")) {
+    if (norm.length <= 220 && norm.includes(" ")) {
         for (const [pattern, replacement] of DYNAMIC_TEXT_PATTERNS) {
             const match = pattern.exec(norm);
             if (match) {
@@ -1219,7 +1221,7 @@ function applyTextNodeTranslation(
     const raw = textNode.nodeValue;
     if (!raw || !HAS_LATIN_RE.test(raw) || translatedNodeValues.get(textNode) === raw) return;
     const trimmed = raw.trim();
-    if (!trimmed || trimmed.length > 220) return;
+    if (!trimmed || trimmed.length > 750) return;
 
     const parent = textNode.parentElement;
     if (!parent) return;

@@ -11147,8 +11147,8 @@
         "No, take me back!": "لا، أريد العودة!",
         "Turn off personalization?": "إيقاف التخصيص؟",
         "Restart the app to apply. The switch takes effect on the next hard launch.": "أعد تشغيل التطبيق لتطبيق التغييرات. سيتم تفعيل التغيير عند إعادة تشغيل التطبيق.",
-        "Launch Phoenix on next start": "تشغيل Phoenix عند بدء التشغيل التالي",
-        "Phoenix": "Phoenix",
+        "Launch Phoenix on next start": "تشغيل فينيكس عند بدء التشغيل التالي",
+        "Phoenix": "فينيكس",
         "Failed to add phone number, please try again later": "فشل إضافة رقم الهاتف، يرجى المحاولة مرة أخرى لاحقًا",
         "Phone number is not valid.": "رقم الهاتف غير صالح.",
         "Account Holder Name": "اسم صاحب الحساب",
@@ -24151,10 +24151,15 @@
         "Ping": "إشارة",
         "Your friends can now draw and stamp over your stream. Toggle this at any time in your stream settings.": "يمكن لأصدقائك الآن الرسم ووضع الطوابع على بثك. يمكنك تبديل هذا الخيار في أي وقت من إعدادات البث.",
         "You can now draw and stamp over your friend's stream. The streamer and all viewers will see it on their screen too!": "يمكنك الآن الرسم ووضع الطوابع على بث صديقك. وسيراها صاحب البث وجميع المشاهدين على شاشاتهم أيضاً!",
-        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can.": "Phoenix هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن.",
-        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can": "Phoenix هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن",
-        "Try Phoenix early with Nitro": "جرّب Phoenix مبكرًا مع Nitro",
-        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime.": "سيصبح Phoenix متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي Nitro تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت.",
-        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime": "سيصبح Phoenix متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي Nitro تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت"
+        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can.": "فينيكس هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن.",
+        "Phoenix is the Discord app rebuilt in Rust. It opens faster and uses fewer resources, so it runs well even on older devices. It's still early. You should expect bugs, but we are fixing them as fast as we can": "فينيكس هو تطبيق ديسكورد المُعاد بناؤه بلغة Rust. يفتح بشكل أسرع ويستهلك موارد أقل، لذا يعمل بكفاءة حتى على الأجهزة الأقدم. لا يزال في مراحله الأولى؛ قد تواجه بعض الأخطاء، لكننا نعمل على إصلاحها بأسرع ما يمكن",
+        "Try Phoenix early with Nitro": "جرّب فينيكس مبكرًا مع نيترو",
+        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime.": "سيصبح فينيكس متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي نيترو تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت.",
+        "Phoenix is coming to everyone for free once it's ready. Nitro members can test it early on desktop and mobile, and switch back anytime": "سيصبح فينيكس متاحًا للجميع مجانًا فور جاهزيته. يمكن لمشتركي نيترو تجربته مبكرًا على الكمبيوتر والهاتف، والعودة إلى النسخة السابقة في أي وقت",
+        "You look so pretty today!": "تبدو رائعًا اليوم!",
+        "You look so pretty today": "تبدو رائعًا اليوم",
+        "Celebrate the real ones": "احتفل بالأشخاص الحقيقيين",
+        "Gift Nitro this season and pick a festive decoration to keep. Treat more friends to collect them all!": "أهدِ نيترو هذا الموسم واختر زينة احتفالية لتحتفظ بها. كافئ المزيد من الأصدقاء لجمعها كلها!",
+        "Gift Nitro this season and pick a festive decoration to keep! Treat more friends to collect them all": "أهدِ نيترو هذا الموسم واختر زينة احتفالية لتحتفظ بها! كافئ المزيد من الأصدقاء لجمعها كلها"
     }
 }
